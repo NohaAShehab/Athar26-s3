@@ -1,0 +1,4 @@
+{
+  "gpt-6-luna": {"input": 0.10, "output": 0.50},
+  "gpt-6.2-sol": {"input": 2.00, "output": 10.00}
+}

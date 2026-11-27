@@ -1,0 +1,21 @@
+ChatCompletion(id='chatcmpl-EosbfXCQBWlYLcYn3RIFcjk786aur',
+
+choices=[Choice(finish_reason='stop', index=0, logprobs=None,
+ message=ChatCompletionMessage
+ (content='Welcome to Nool—your next chapter starts here.
+ \nWe’re glad you’re with us.',
+ refusal=None, role='assistant', annotations=[],
+ audio=None, function_call=None, tool_calls=None))],
+ created=1795795015, model='gpt-6-luna',
+  object='chat.completion', metadata=None,
+   moderation=None, service_tier='default',
+   system_fingerprint=None,
+   usage=CompletionUsage(completion_tokens=67,
+   prompt_tokens=15, total_tokens=82,
+   completion_tokens_details=CompletionTokensDetails
+   (accepted_prediction_tokens=0, audio_tokens=0,
+   reasoning_tokens=38, rejected_prediction_tokens=0,
+   text_tokens=None),
+    prompt_tokens_details=PromptTokensDetails(audio_tokens=0,
+     cache_write_tokens=0, cached_tokens=0,
+ image_tokens=None, text_tokens=None)))
